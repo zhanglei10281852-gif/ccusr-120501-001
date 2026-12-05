@@ -1,0 +1,8 @@
+{
+  "track": "clip.wav",
+  "captions": "clip.zh.vtt",
+  "observation": "prior-optics-3",
+  "revision": 3,
+  "from_ms": 62000,
+  "until_ms": 80000
+}

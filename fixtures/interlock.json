@@ -1,0 +1,94 @@
+{
+  "roles": [
+    {
+      "id": "teacher-lab",
+      "role": "onsite",
+      "local_panel": "local-panel"
+    },
+    {
+      "id": "teacher-net",
+      "role": "lesson",
+      "local_panel": null
+    }
+  ],
+  "limits": [
+    {
+      "bench": "bench-6",
+      "mount": "fit-B3",
+      "closed_required_when_move": true,
+      "slot": 4,
+      "accept_mdeg": [
+        0,
+        70000
+      ]
+    },
+    {
+      "bench": "bench-3",
+      "mount": "fit-A2",
+      "closed_required_when_move": true,
+      "slot": 2,
+      "accept_mdeg": [
+        0,
+        30000
+      ]
+    }
+  ],
+  "anchors": [
+    {
+      "device": "sh-6",
+      "boot": 15,
+      "local": 50,
+      "time": [
+        1325,
+        1330
+      ]
+    },
+    {
+      "device": "sh-6",
+      "boot": 16,
+      "local": 6,
+      "time": [
+        1391,
+        1394
+      ]
+    }
+  ],
+  "records": [
+    {
+      "device": "sh-6",
+      "boot": 15,
+      "seq": 44,
+      "tick": 47,
+      "contact_shut": true,
+      "contact_expose": false,
+      "wheel_slot": 4
+    },
+    {
+      "device": "sh-6",
+      "boot": 15,
+      "seq": 45,
+      "tick": 53,
+      "contact_shut": false,
+      "contact_expose": true,
+      "wheel_slot": 4
+    },
+    {
+      "device": "sh-6",
+      "boot": 16,
+      "seq": 0,
+      "tick": 6,
+      "contact_shut": false,
+      "contact_expose": false,
+      "wheel_slot": 3
+    },
+    {
+      "device": "sh-6",
+      "boot": 16,
+      "seq": 1,
+      "tick": 14,
+      "contact_shut": true,
+      "contact_expose": false,
+      "wheel_slot": 3
+    }
+  ]
+}

@@ -121,27 +121,24 @@
     "id": "lab-map-4b",
     "at": 1370,
     "coord_replaces": "lab-map-4a",
-    "sample_to_bench_delta_um": [
-      0,
-      -50
-    ],
+    "frame": "machine-absolute",
     "removed_polygons_um": [
       [
         [
-          2760,
+          2750,
           800
         ],
         [
-          2885,
+          2820,
           800
         ],
         [
-          2885,
-          877
+          2820,
+          935
         ],
         [
-          2760,
-          877
+          2750,
+          935
         ]
       ]
     ]
@@ -149,22 +146,23 @@
   "target_scan": {
     "id": "exercise-4",
     "cohort": "A",
+    "frame": "sample-local",
     "points_um": [
       [
-        2740,
-        900
+        20,
+        38
       ],
       [
-        2810,
-        900
+        67,
+        40
       ],
       [
-        2860,
-        900
+        106,
+        39
       ],
       [
-        2900,
-        900
+        142,
+        38
       ]
     ],
     "angles_mdeg": [
@@ -206,7 +204,7 @@
       "epoch": 14,
       "source_at": 1369,
       "probe": 11,
-      "shot": 81,
+      "shot": 103,
       "source": "exposure"
     }
   ],
