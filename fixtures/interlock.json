@@ -51,6 +51,15 @@
         1391,
         1394
       ]
+    },
+    {
+      "device": "sh-3",
+      "boot": 24,
+      "local": 6,
+      "time": [
+        1384,
+        1386
+      ]
     }
   ],
   "records": [
@@ -85,10 +94,86 @@
       "device": "sh-6",
       "boot": 16,
       "seq": 1,
-      "tick": 14,
+      "tick": 10,
       "contact_shut": true,
       "contact_expose": false,
       "wheel_slot": 3
+    },
+    {
+      "device": "sh-6",
+      "boot": 16,
+      "seq": 2,
+      "tick": 14,
+      "contact_shut": true,
+      "contact_expose": false,
+      "wheel_slot": 4
+    },
+    {
+      "device": "sh-6",
+      "boot": 16,
+      "seq": 3,
+      "tick": 17,
+      "contact_shut": false,
+      "contact_expose": true,
+      "wheel_slot": 4
+    },
+    {
+      "device": "sh-6",
+      "boot": 16,
+      "seq": 4,
+      "tick": 29,
+      "contact_shut": true,
+      "contact_expose": false,
+      "wheel_slot": 4
+    },
+    {
+      "device": "sh-3",
+      "boot": 24,
+      "seq": 41,
+      "tick": 11,
+      "contact_shut": true,
+      "contact_expose": false,
+      "wheel_slot": 2
+    },
+    {
+      "device": "sh-3",
+      "boot": 24,
+      "seq": 42,
+      "tick": 13,
+      "contact_shut": false,
+      "contact_expose": true,
+      "wheel_slot": 2
+    },
+    {
+      "device": "sh-3",
+      "boot": 24,
+      "seq": 43,
+      "tick": 35,
+      "contact_shut": true,
+      "contact_expose": false,
+      "wheel_slot": 2
+    }
+  ],
+  "local_actions": [
+    {
+      "teacher": "teacher-lab",
+      "bench": "bench-6",
+      "interlock_boot": 16,
+      "actual_ready": 1403,
+      "panel_ticket": "local-6-1394",
+      "wheel_slot": 4,
+      "mechanical_move_completed": 1402,
+      "observed_contact": 2
+    },
+    {
+      "teacher": "teacher-lab",
+      "bench": "bench-3",
+      "interlock_boot": 24,
+      "actual_ready": 1393,
+      "panel_ticket": "local-3-1389",
+      "wheel_slot": 2,
+      "mechanical_move_completed": 1392,
+      "observed_contact": 41
     }
   ]
 }

@@ -83,7 +83,7 @@
       "cohort": "A",
       "approach": "alternate-azimuth-ring",
       "zone": "fit-A2",
-      "begins": 1384,
+      "begins": 1386,
       "shots": [
         201,
         202
@@ -159,7 +159,7 @@
         503.6,
         548.8
       ],
-      "at": 1395
+      "at": 1396
     },
     {
       "bench": "bench-3",
@@ -211,7 +211,7 @@
         503.8,
         546.2
       ],
-      "at": 1392
+      "at": 1406
     },
     {
       "bench": "bench-6",
