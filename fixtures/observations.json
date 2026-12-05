@@ -1,0 +1,412 @@
+{
+  "mount_slots": [
+    {
+      "group": "A",
+      "mount": "fit-A2",
+      "bench": "bench-3",
+      "start": 1020,
+      "end": 1500
+    },
+    {
+      "group": "B",
+      "mount": "fit-B3",
+      "bench": "bench-6",
+      "start": 1120,
+      "end": 1510
+    }
+  ],
+  "stable": [
+    {
+      "probe": 12,
+      "shot": 10,
+      "bench": "bench-6",
+      "motion": 117,
+      "common": [
+        1276,
+        1285
+      ],
+      "angle_mdeg": 0,
+      "wheel": 1,
+      "light": "dark"
+    },
+    {
+      "probe": 12,
+      "shot": 11,
+      "bench": "bench-6",
+      "motion": 117,
+      "common": [
+        1289,
+        1298
+      ],
+      "angle_mdeg": 0,
+      "wheel": 1,
+      "light": "white"
+    },
+    {
+      "probe": 12,
+      "shot": 12,
+      "bench": "bench-6",
+      "motion": 117,
+      "common": [
+        1320,
+        1331
+      ],
+      "angle_mdeg": 0,
+      "wheel": 1,
+      "light": "sample"
+    },
+    {
+      "probe": 13,
+      "shot": 33,
+      "bench": "bench-3",
+      "motion": 3,
+      "common": [
+        1299,
+        1308
+      ],
+      "angle_mdeg": 15009,
+      "wheel": 2,
+      "light": "dark"
+    },
+    {
+      "probe": 13,
+      "shot": 34,
+      "bench": "bench-3",
+      "motion": 3,
+      "common": [
+        1314,
+        1323
+      ],
+      "angle_mdeg": 15009,
+      "wheel": 2,
+      "light": "white"
+    },
+    {
+      "probe": 13,
+      "shot": 35,
+      "bench": "bench-3",
+      "motion": 3,
+      "common": [
+        1336,
+        1346
+      ],
+      "angle_mdeg": 15009,
+      "wheel": 2,
+      "light": "sample"
+    }
+  ],
+  "coarse_schedule": [
+    {
+      "bench": "bench-3",
+      "group": "A",
+      "angles_mdeg": [
+        0,
+        15000
+      ],
+      "takes": 52,
+      "latest_end": 1420
+    },
+    {
+      "bench": "bench-6",
+      "group": "B",
+      "angles_mdeg": [
+        0,
+        10000
+      ],
+      "takes": 57,
+      "latest_end": 1430
+    }
+  ],
+  "course_revision": {
+    "id": "lab-map-4b",
+    "at": 1370,
+    "coord_replaces": "lab-map-4a",
+    "sample_to_bench_delta_um": [
+      0,
+      -50
+    ],
+    "removed_polygons_um": [
+      [
+        [
+          2760,
+          800
+        ],
+        [
+          2885,
+          800
+        ],
+        [
+          2885,
+          877
+        ],
+        [
+          2760,
+          877
+        ]
+      ]
+    ]
+  },
+  "target_scan": {
+    "id": "exercise-4",
+    "cohort": "A",
+    "points_um": [
+      [
+        2740,
+        900
+      ],
+      [
+        2810,
+        900
+      ],
+      [
+        2860,
+        900
+      ],
+      [
+        2900,
+        900
+      ]
+    ],
+    "angles_mdeg": [
+      0,
+      15000,
+      23000,
+      29000
+    ],
+    "bands_nm": [
+      390,
+      419,
+      432,
+      499,
+      530,
+      613
+    ]
+  },
+  "queued_feedback": [
+    {
+      "bench": "bench-6",
+      "at": 1360,
+      "epoch": 14,
+      "issued": 4,
+      "started": 1,
+      "finished": 0
+    },
+    {
+      "bench": "bench-6",
+      "at": 1373,
+      "epoch": 14,
+      "issued": 4,
+      "started": 1,
+      "finished": 1,
+      "last_stop_index": 0
+    },
+    {
+      "bench": "bench-6",
+      "at": 1383,
+      "epoch": 14,
+      "source_at": 1369,
+      "probe": 11,
+      "shot": 81,
+      "source": "exposure"
+    }
+  ],
+  "recovery": [
+    {
+      "bench": "bench-3",
+      "at": 1367,
+      "physical_limits": 0,
+      "home_generation": 4,
+      "ready": true
+    },
+    {
+      "bench": "bench-6",
+      "at": 1379,
+      "physical_limits": 0,
+      "home_generation": 9,
+      "ready": true
+    }
+  ],
+  "reference_attempts": [
+    {
+      "room": "A",
+      "bench": "bench-3",
+      "when_wired": 1270,
+      "ready_after": 1330,
+      "full_end": 1410,
+      "calibration": "fit-A2-f2",
+      "prior_shot": 81,
+      "returned": 1450
+    },
+    {
+      "room": "B",
+      "bench": "bench-6",
+      "when_wired": 1270,
+      "ready_after": 1330,
+      "full_end": 1410,
+      "calibration": "fit-B3-f1",
+      "retake_shot": 105,
+      "returned": 1450
+    }
+  ],
+  "registration": [
+    {
+      "mount": "fit-A2",
+      "bench": "bench-3",
+      "lens": "blue-2",
+      "tolerance_um": 28,
+      "landmarks": [
+        {
+          "sample_um": [
+            0,
+            0
+          ],
+          "bench_um": [
+            2700,
+            850
+          ],
+          "pixel": [
+            2,
+            1
+          ]
+        },
+        {
+          "sample_um": [
+            150,
+            0
+          ],
+          "bench_um": [
+            2848,
+            868
+          ],
+          "pixel": [
+            14,
+            2
+          ]
+        },
+        {
+          "sample_um": [
+            0,
+            90
+          ],
+          "bench_um": [
+            2687,
+            939
+          ],
+          "pixel": [
+            1,
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "mount": "fit-B3",
+      "bench": "bench-6",
+      "lens": "amber-4",
+      "tolerance_um": 42,
+      "landmarks": [
+        {
+          "sample_um": [
+            0,
+            0
+          ],
+          "bench_um": [
+            2730,
+            804
+          ],
+          "pixel": [
+            6,
+            1
+          ]
+        },
+        {
+          "sample_um": [
+            150,
+            0
+          ],
+          "bench_um": [
+            2850,
+            894
+          ],
+          "pixel": [
+            14,
+            7
+          ]
+        },
+        {
+          "sample_um": [
+            0,
+            90
+          ],
+          "bench_um": [
+            2676,
+            876
+          ],
+          "pixel": [
+            3,
+            7
+          ]
+        }
+      ]
+    }
+  ],
+  "reference_evidence": [
+    {
+      "probe": 11,
+      "shot": 81,
+      "mount": "fit-A2",
+      "lens": "blue-2",
+      "x_um": 2740,
+      "z_um": 900,
+      "angle_mdeg": 0,
+      "exposure_common": [
+        1210,
+        1216
+      ],
+      "mechanical_ack_common": 1202,
+      "light": "sample"
+    },
+    {
+      "probe": 11,
+      "shot": 101,
+      "mount": "fit-A2",
+      "lens": "blue-2",
+      "x_um": 2740,
+      "z_um": 900,
+      "angle_mdeg": 0,
+      "exposure_common": [
+        1334,
+        1340
+      ],
+      "mechanical_ack_common": 1320,
+      "light": "white"
+    },
+    {
+      "probe": 11,
+      "shot": 102,
+      "mount": "fit-B3",
+      "lens": "amber-4",
+      "x_um": 2730,
+      "z_um": 804,
+      "angle_mdeg": 0,
+      "exposure_common": [
+        1334,
+        1340
+      ],
+      "mechanical_ack_common": 1320,
+      "light": "white"
+    }
+  ],
+  "analysis_archive": {
+    "container": "FITS",
+    "science_extname": "SPECTRUM",
+    "mask_extname": "VALID",
+    "axis_nm_field": "WAVE_NM",
+    "citation_keywords": [
+      "EXPID",
+      "SAMPLEID",
+      "CALID",
+      "OBSREV"
+    ]
+  }
+}

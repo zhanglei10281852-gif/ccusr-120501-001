@@ -1,0 +1,175 @@
+{
+  "devices": [
+    {
+      "id": "bench-3",
+      "slave": 2,
+      "local_boot": 7,
+      "accepts_batch": false
+    },
+    {
+      "id": "bench-6",
+      "slave": 4,
+      "local_boot": 9,
+      "accepts_batch": true,
+      "queue_slots": 5
+    },
+    {
+      "id": "local-panel",
+      "slave": 3,
+      "local_boot": 5
+    }
+  ],
+  "registers": {
+    "axis_x": [
+      10,
+      11
+    ],
+    "axis_z": [
+      12,
+      13
+    ],
+    "angle": [
+      14,
+      15
+    ],
+    "status": 16,
+    "limits": 17,
+    "tick": [
+      18,
+      19
+    ],
+    "session": 21,
+    "move_id": 22,
+    "request_x": [
+      26,
+      27
+    ],
+    "request_z": [
+      28,
+      29
+    ],
+    "request_angle": [
+      30,
+      31
+    ],
+    "motion": 32
+  },
+  "command": {
+    "home": 1,
+    "move": 2,
+    "hold": 3,
+    "release_local": 4,
+    "queue_submit": 5,
+    "queue_replace": 6,
+    "abort_unstarted": 7
+  },
+  "queue_registers": {
+    "queue_epoch": 100,
+    "issued_count": 101,
+    "started_count": 102,
+    "finished_count": 103,
+    "last_stop_index": 104,
+    "ack_epoch": 105,
+    "queue_position_words": [
+      110,
+      139
+    ]
+  },
+  "rig_offsets": [
+    {
+      "epoch": "fit-A2",
+      "setpoint_um": [
+        2810,
+        900
+      ],
+      "mount_std_error_um": 31,
+      "angle_mdeg": 17010
+    },
+    {
+      "epoch": "fit-B3",
+      "setpoint_um": [
+        2810,
+        870
+      ],
+      "mount_std_error_um": 43,
+      "angle_mdeg": 17140
+    }
+  ],
+  "telemetry": [
+    {
+      "actor": "bench-3",
+      "boot": 7,
+      "session": 6,
+      "move_id": 65534,
+      "x": 2804,
+      "z": 898,
+      "angle": 17006,
+      "limits": 0,
+      "tick": 211
+    },
+    {
+      "actor": "bench-3",
+      "boot": 7,
+      "session": 6,
+      "move_id": 65535,
+      "x": 2806,
+      "z": 885,
+      "angle": 17108,
+      "limits": 1,
+      "tick": 305
+    },
+    {
+      "actor": "bench-3",
+      "boot": 8,
+      "session": 1,
+      "move_id": 0,
+      "x": -301,
+      "z": 880,
+      "angle": 17020,
+      "limits": 0,
+      "tick": 11
+    }
+  ],
+  "clock": [
+    {
+      "id": "bench-3",
+      "boot": 7,
+      "offset": [
+        999,
+        1004
+      ]
+    },
+    {
+      "id": "bench-3",
+      "boot": 8,
+      "offset": [
+        1370,
+        1374
+      ]
+    },
+    {
+      "id": "probe-11",
+      "boot": 6,
+      "offset": [
+        999,
+        1003
+      ]
+    },
+    {
+      "id": "probe-12",
+      "boot": 2,
+      "offset": [
+        1040,
+        1044
+      ]
+    },
+    {
+      "id": "camera-2",
+      "boot": 5,
+      "offset": [
+        1008,
+        1016
+      ]
+    }
+  ]
+}

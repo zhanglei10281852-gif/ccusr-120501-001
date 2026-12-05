@@ -1,0 +1,197 @@
+{
+  "groups": [
+    {
+      "room": "A",
+      "active": [
+        1010,
+        1500
+      ],
+      "mount": "fit-A2",
+      "fixed_probe": 13,
+      "min_angles": [
+        0,
+        15
+      ],
+      "max_error_nm": 11
+    },
+    {
+      "room": "B",
+      "active": [
+        1120,
+        1510
+      ],
+      "mount": "fit-B3",
+      "fixed_probe": 12,
+      "min_angles": [
+        0,
+        10
+      ],
+      "max_error_nm": 12
+    }
+  ],
+  "shared": {
+    "probe": 11,
+    "released_at": 1230,
+    "must_return": 1460,
+    "move_ms": 40,
+    "recalibrate_ms": 60,
+    "full_scan_ms": 80
+  },
+  "materials": [
+    {
+      "id": "sample-42",
+      "title": "黄绿彩陶试片"
+    },
+    {
+      "id": "white-1",
+      "title": "漫反射参考片"
+    },
+    {
+      "id": "dark-cup",
+      "title": "遮光套"
+    }
+  ],
+  "validation": {
+    "probe-11": {
+      "bands_nm": [
+        390,
+        405,
+        432,
+        469,
+        503,
+        519,
+        547,
+        580,
+        629,
+        680
+      ],
+      "max_error_nm": 3
+    },
+    "probe-12": {
+      "bands_nm": [
+        393,
+        410,
+        466,
+        505,
+        539,
+        585,
+        635,
+        685
+      ],
+      "max_error_nm": 9
+    },
+    "probe-13": {
+      "bands_nm": [
+        388,
+        420,
+        466,
+        503,
+        546,
+        585,
+        635,
+        685
+      ],
+      "max_error_nm": 10
+    }
+  },
+  "frames": [
+    {
+      "device": 11,
+      "boot": 6,
+      "shot": 81,
+      "local": 210,
+      "kind": "sample",
+      "group": "A",
+      "mount": "fit-A2"
+    },
+    {
+      "device": 12,
+      "boot": 2,
+      "shot": 10,
+      "local": 238,
+      "kind": "dark",
+      "group": "B",
+      "mount": "fit-B3"
+    },
+    {
+      "device": 12,
+      "boot": 2,
+      "shot": 11,
+      "local": 251,
+      "kind": "white",
+      "group": "B",
+      "mount": "fit-B3"
+    },
+    {
+      "device": 12,
+      "boot": 2,
+      "shot": 12,
+      "local": 284,
+      "kind": "sample",
+      "group": "B",
+      "mount": "fit-B3"
+    },
+    {
+      "device": 13,
+      "boot": 4,
+      "shot": 33,
+      "local": 220,
+      "kind": "dark",
+      "group": "A",
+      "mount": "fit-A2"
+    },
+    {
+      "device": 13,
+      "boot": 4,
+      "shot": 34,
+      "local": 236,
+      "kind": "white",
+      "group": "A",
+      "mount": "fit-A2"
+    },
+    {
+      "device": 13,
+      "boot": 4,
+      "shot": 35,
+      "local": 258,
+      "kind": "sample",
+      "group": "A",
+      "mount": "fit-A2"
+    }
+  ],
+  "relative_clock": [
+    {
+      "device": 13,
+      "boot": 4,
+      "local": 220,
+      "common": [
+        1299,
+        1304
+      ]
+    }
+  ],
+  "room_clients": [
+    {
+      "id": "read-lab",
+      "room": "A",
+      "transport": "parts",
+      "reception": [
+        1210,
+        1360
+      ],
+      "catchup": [
+        1415,
+        1490
+      ]
+    },
+    {
+      "id": "school-player",
+      "room": "B",
+      "transport": "playlist",
+      "reception": [
+        1150,
+        1500
+      ]
+    }
+  ]
+}
