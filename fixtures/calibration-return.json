@@ -1,0 +1,243 @@
+{
+  "external_file": "calibration-return.fits",
+  "producer": "east-optics-archive",
+  "submitted_at": 1385,
+  "endpoint": "bench-6",
+  "probe": 11,
+  "accepted_sensor_family": "sp-11",
+  "air_temperature_c": [
+    23.0,
+    23.8
+  ],
+  "applicable_reference_temperature_c": [
+    21.0,
+    24.0
+  ],
+  "reference_window_ms": [
+    1370,
+    1455
+  ],
+  "dark_limits": {
+    "max_drift_counts": 7,
+    "previous_counts": [
+      22,
+      23,
+      20,
+      22
+    ],
+    "current_counts": [
+      23,
+      34,
+      24,
+      22
+    ]
+  },
+  "field_comparison": {
+    "second_lamp": "white-2",
+    "expected_peaks_nm": [
+      432,
+      469,
+      503,
+      547
+    ],
+    "measured_peaks_nm": [
+      433.1,
+      474.2,
+      503.5,
+      562.4
+    ],
+    "error_at_most_nm": 3.0
+  },
+  "operator_reports": [
+    {
+      "device": "bench-6",
+      "slot": "white-2",
+      "at": 1403,
+      "actual": true
+    },
+    {
+      "device": "bench-6",
+      "slot": "dark-cup",
+      "at": 1408,
+      "actual": true
+    }
+  ],
+  "repair_request": {
+    "lesson": "experiment-3",
+    "requested_bands_nm": [
+      432,
+      469,
+      503,
+      547
+    ],
+    "sample_local_roi_um": [
+      0,
+      0,
+      140,
+      85
+    ],
+    "due_at": 1508
+  },
+  "retake_paths": [
+    {
+      "cohort": "A",
+      "approach": "alternate-azimuth-ring",
+      "zone": "fit-A2",
+      "begins": 1384,
+      "shots": [
+        201,
+        202
+      ],
+      "stops_machine_um": [
+        [
+          2720,
+          955
+        ],
+        [
+          2858,
+          951
+        ]
+      ],
+      "covers_degrees": [
+        0,
+        15,
+        23,
+        29
+      ],
+      "completion_at": 1410
+    },
+    {
+      "cohort": "B",
+      "approach": "active-B-queue",
+      "zone": "fit-B3",
+      "begins": 1387,
+      "shots": [
+        205,
+        206
+      ],
+      "stops_machine_um": [
+        [
+          2830,
+          941
+        ],
+        [
+          2910,
+          933
+        ]
+      ],
+      "covers_degrees": [
+        0,
+        10,
+        23,
+        29
+      ],
+      "completion_at": 1410
+    }
+  ],
+  "device_observed": [
+    {
+      "bench": "bench-3",
+      "shot": 201,
+      "boot": 8,
+      "cal": "wheel-remote-11",
+      "probe": 11,
+      "dark": [
+        22,
+        24,
+        25,
+        27
+      ],
+      "signal": [
+        770,
+        855,
+        903,
+        957
+      ],
+      "peaks_nm": [
+        432.1,
+        468.1,
+        503.6,
+        548.8
+      ],
+      "at": 1395
+    },
+    {
+      "bench": "bench-3",
+      "shot": 202,
+      "boot": 8,
+      "cal": "wheel-remote-11",
+      "probe": 11,
+      "dark": [
+        21,
+        23,
+        24,
+        26
+      ],
+      "signal": [
+        720,
+        823,
+        941,
+        930
+      ],
+      "peaks_nm": [
+        432.4,
+        468.5,
+        503.2,
+        548.1
+      ],
+      "at": 1408
+    },
+    {
+      "bench": "bench-6",
+      "shot": 205,
+      "boot": 9,
+      "cal": "wheel-remote-11",
+      "probe": 11,
+      "dark": [
+        23,
+        23,
+        26,
+        22
+      ],
+      "signal": [
+        732,
+        882,
+        929,
+        833
+      ],
+      "peaks_nm": [
+        432.6,
+        468.9,
+        503.8,
+        546.2
+      ],
+      "at": 1392
+    },
+    {
+      "bench": "bench-6",
+      "shot": 206,
+      "boot": 9,
+      "cal": "wheel-remote-11",
+      "probe": 11,
+      "dark": [
+        22,
+        25,
+        27,
+        28
+      ],
+      "signal": [
+        732,
+        887,
+        962,
+        799
+      ],
+      "peaks_nm": [
+        432.2,
+        468.5,
+        503.5,
+        546.2
+      ],
+      "at": 1408
+    }
+  ]
+}
